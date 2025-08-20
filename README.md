@@ -8,10 +8,6 @@
 
 I'm a passionate full-stack developer with a drive to turn ideas into pixel-perfect realities. By day, I'm building Products, a platform fueled by Next.js, Prisma, Typescript and TailwindCSS .
 
-## Projects
-
-You can find a collection of my projects on my website: [chandraprakash.vercel.app](https://chandraprakash.vercel.app/). These projects showcase my skills in frontend development and range from simple landing pages to more complex web applications.
-
 ## Contact Me
 
 If you would like to get in touch with me, please feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/chandraprakash-darji/) or [Twitter](https://twitter.com/chandra_7852). You can also send me an email at [prakashchandra3786@gmail.com](mailto:prakashchandra3786@gmail.com).
