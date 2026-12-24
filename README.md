@@ -11,6 +11,6 @@ software engineer in india. typescript backends, devops and distributed systems.
 
 - [brick](https://github.com/get-brickkit/brick): backend framework for effect, on bun
 - [plaq](https://github.com/get-brickkit/plaq): code to png in one rust binary, no browser
-- [uptime kit](https://github.com/get-brickkit/uptime-kit): self-hosted uptime monitor, in progress
+- [wakebird](https://github.com/get-brickkit/wakebird): self-hosted uptime monitor, in progress
 
 [website](https://www.elregaldo.com) · [x](https://x.com/chandra_7852) · [linkedin](https://www.linkedin.com/in/chandraprakash-darji/) · [email](mailto:me@elregaldo.com)
